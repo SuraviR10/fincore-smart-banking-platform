@@ -20,7 +20,7 @@ The admin module must provide controlled access to operational information, supp
 4. System verifies the administrator's role and permissions.
 5. Administrator is redirected to the admin dashboard.
 
-Business rules:
+### Business Rules
 
 - Admin access must be separate from ordinary customer permissions.
 - Only authorised administrators can access administrative operations.
@@ -51,7 +51,7 @@ Business rules:
 5. System displays relevant customer and account information.
 6. Administrator can perform permitted administrative actions.
 
-Business rules:
+### Business Rules
 
 - Customer information must be protected.
 - Sensitive information must be masked where appropriate.
@@ -108,13 +108,13 @@ A customer reports that money was deducted, but the receiver has not received th
 10. System records the administrative action in the audit log.
 11. Customer can view the updated transaction status.
 
-Important rules:
+### Important Rules
 
 - An administrator must not mark an uncertain transaction as successful or failed without sufficient evidence.
 - A pending transaction must not be blindly retried.
 - Financial corrections must use the appropriate reversal process.
 - Every investigation must have a traceable record.
-- In this educational project, reconciliation will use simulated transaction and provider records. No actual bank or payment network is connected.
+- Reconciliation will use simulated transaction and provider records. FinCore will not connect to actual banking networks.
 
 ## 9. Complaint Management Journey
 
@@ -129,7 +129,7 @@ Important rules:
 9. Administrator updates the complaint status.
 10. Customer can view the complaint's progress.
 
-Proposed complaint statuses:
+### Proposed Complaint Statuses
 
 - Submitted
 - Under Review
@@ -148,6 +148,8 @@ The system must record important administrative activities, including:
 - Reconciliation decisions.
 - Reversal requests and approvals.
 - Complaint status changes.
+
+### Audit Record Information
 
 Each audit record should contain:
 
